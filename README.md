@@ -20,13 +20,13 @@ Students can enter their marks for different subjects, and the system calculates
 - 70% – 79% = B
 - 60% – 69% = C
 - 50% – 59% = D
-- Below 50% = Fail
+- Below 49% = Fail
 
 ## Example
 
 ```text
 English: 70
-Urdu: 65
+Computer: 65
 Math: 60
 
 Total Marks: 195

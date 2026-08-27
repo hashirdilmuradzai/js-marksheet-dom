@@ -5,7 +5,9 @@ const chemistryInput = document.querySelector("#chemistry");
 const physicsInput = document.querySelector("#physics");
 
 const obtainedMarks = document.querySelector("#obtained");
+
 const obtainedPercentage = document.querySelector("#percentage");
+
 const grade = document.querySelector("#grade");
 
 function resultCard(event) {
