@@ -9,11 +9,11 @@
   <body>
     <div class="container">
       <h1 class="title">Student Marksheet & Grade Calculator</h1>
-      <form action="">
+      <form onsubmit="resultCard(event)">
         <div class="input-row">
-          <label for="english-input">English Marks</label>
+          <label for="english">English Marks</label>
           <input
-            id="english-input"
+            id="english"
             type="number"
             placeholder="Enter Your Marks"
             min="0"
@@ -22,9 +22,9 @@
           />
         </div>
         <div class="input-row">
-          <label for="maths-input">Maths Marks</label>
+          <label for="maths">Maths Marks</label>
           <input
-            id="maths-input"
+            id="maths"
             type="number"
             placeholder="Enter Your Marks"
             min="0"
@@ -33,9 +33,9 @@
           />
         </div>
         <div class="input-row">
-          <label for="biology-input">Biology Marks</label>
+          <label for="computer">Biology Marks</label>
           <input
-            id="biology-input"
+            id="computer"
             type="number"
             placeholder="Enter Your Marks"
             min="0"
@@ -44,9 +44,9 @@
           />
         </div>
         <div class="input-row">
-          <label for="chemistry-input">Chemistry Marks</label>
+          <label for="chemistry">Chemistry Marks</label>
           <input
-            id="chemistry-input"
+            id="chemistry"
             type="number"
             placeholder="Enter Your Marks"
             min="0"
@@ -55,9 +55,9 @@
           />
         </div>
         <div class="input-row">
-          <label for="physics-input">Physics Marks</label>
+          <label for="physics">Physics Marks</label>
           <input
-            id="physics-input"
+            id="physics"
             type="number"
             placeholder="Enter Your Marks"
             min="0"
@@ -65,7 +65,7 @@
             required
           />
         </div>
-        <button type="submit">Submit</button>
+        <button type="submit">Calculate</button>
       </form>
       <div class="result-box">
         <div class="result-item">
@@ -74,15 +74,15 @@
         </div>
         <div class="result-item">
           <p class="result-label">Obtained Marks</p>
-          <p class="result-value">500</p>
+          <p class="result-value" id="obtained"></p>
         </div>
         <div class="result-item">
           <p class="result-label">Percentage</p>
-          <p class="result-value">65%</p>
+          <p class="result-value" id="percentage"></p>
         </div>
         <div class="result-item">
           <p class="result-label">Grade</p>
-          <p class="result-value">C</p>
+          <p class="result-value" id="grade"></p>
         </div>
       </div>
     </div>
