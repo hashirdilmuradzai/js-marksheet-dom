@@ -5,12 +5,10 @@ const chemistryInput = document.querySelector("#chemistry");
 const physicsInput = document.querySelector("#physics");
 
 const obtainedMarks = document.querySelector("#obtained");
-
 const obtainedPercentage = document.querySelector("#percentage");
+const obtainedGrade = document.querySelector("#grade");
 
-const grade = document.querySelector("#grade");
-
-function resultCard(event) {
+function marksheet(event) {
   event.preventDefault();
 
   const englishMarks = Number(englishInput.value);
@@ -24,21 +22,21 @@ function resultCard(event) {
 
   obtainedMarks.innerHTML = totalMarks;
 
-  const totalPercentage = (totalMarks * 100) / 500;
+  const totalPercentage = (totalMarks / 500) * 100;
 
-  obtainedPercentage.innerHTML = totalPercentage + "%";
+  obtainedPercentage.innerHTML = totalPercentage.toFixed(2) + "%";
 
-  if (totalPercentage >= 90) {
-    grade.innerHTML = "A+";
+  if (totalPercentage >= 90 && totalPercentage <= 100) {
+    obtainedGrade.innerHTML = "A+";
   } else if (totalPercentage >= 80) {
-    grade.innerHTML = "A";
+    obtainedGrade.innerHTML = "A";
   } else if (totalPercentage >= 70) {
-    grade.innerHTML = "B";
+    obtainedGrade.innerHTML = "B";
   } else if (totalPercentage >= 60) {
-    grade.innerHTML = "C";
+    obtainedGrade.innerHTML = "C";
   } else if (totalPercentage >= 50) {
-    grade.innerHTML = "D";
+    obtainedGrade.innerHTML = "D";
   } else {
-    grade.innerHTML = "Fail";
+    obtainedGrade.innerHTML = "Fail";
   }
 }

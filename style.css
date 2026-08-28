@@ -37,8 +37,7 @@ label {
 
 input {
   flex: 1;
-  height: 55px;
-  padding: 0 16px;
+  padding: 18px 16px;
   font-size: 18px;
   border: 2px solid #d9dee7;
   border-radius: 10px;
@@ -105,4 +104,19 @@ button:hover {
 
 .result-item:last-child {
   border-bottom: none;
+}
+
+@media (max-width: 576px) {
+  .input-row {
+    flex-direction: column;
+  }
+
+  label {
+    width: 100%;
+    text-align: center;
+  }
+
+  input {
+    width: 100%;
+  }
 }
